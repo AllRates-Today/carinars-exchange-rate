@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by Customs Administration of Serbia — 23 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-30 by Customs Administration of Serbia — 23 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RSD | weekly | 29.1566 |
-| AUD | RSD | weekly | 71.4666 |
-| BAM | RSD | weekly | 60.149 |
-| BYN | RSD | weekly | 35.6175 |
-| CAD | RSD | weekly | 74.7593 |
-| CHF | RSD | weekly | 127.1659 |
-| CNY | RSD | weekly | 16.058 |
-| CZK | RSD | weekly | 4.8127 |
-| DKK | RSD | weekly | 15.7377 |
-| EUR | RSD | weekly | 117.6412 |
-| GBP | RSD | weekly | 140.4 |
-| HUF | RSD | weekly | 0.314734 |
-| INR | RSD | weekly | 1.1511 |
-| JPY | RSD | weekly | 0.67262 |
-| KWD | RSD | weekly | 346.5131 |
-| MKD | RSD | weekly | 1.9002 |
-| NOK | RSD | weekly | 10.9733 |
-| PLN | RSD | weekly | 26.494 |
-| RON | RSD | weekly | 21.9783 |
-| RUB | RSD | weekly | 1.3072 |
-| SEK | RSD | weekly | 10.5219 |
-| TRY | RSD | weekly | 2.1191 |
-| USD | RSD | weekly | 107.0731 |
+| AED | RSD | weekly | 29.1637 |
+| AUD | RSD | weekly | 71.4479 |
+| BAM | RSD | weekly | 60.1442 |
+| BYN | RSD | weekly | 35.6158 |
+| CAD | RSD | weekly | 75.2459 |
+| CHF | RSD | weekly | 128.4191 |
+| CNY | RSD | weekly | 16.0946 |
+| CZK | RSD | weekly | 4.8125 |
+| DKK | RSD | weekly | 15.7369 |
+| EUR | RSD | weekly | 117.6319 |
+| GBP | RSD | weekly | 140.5903 |
+| HUF | RSD | weekly | 0.317255 |
+| INR | RSD | weekly | 1.1533 |
+| JPY | RSD | weekly | 0.672336 |
+| KWD | RSD | weekly | 346.7922 |
+| MKD | RSD | weekly | 1.9031 |
+| NOK | RSD | weekly | 11.012 |
+| PLN | RSD | weekly | 26.2882 |
+| RON | RSD | weekly | 22.0181 |
+| RUB | RSD | weekly | 1.3025 |
+| SEK | RSD | weekly | 10.5155 |
+| TRY | RSD | weekly | 2.1109 |
+| USD | RSD | weekly | 107.1426 |
 
 </details>
 
